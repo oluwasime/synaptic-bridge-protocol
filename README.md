@@ -1,0 +1,1 @@
+# synaptic-bridge-protocol
